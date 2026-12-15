@@ -1,0 +1,8 @@
+pandas
+numpy
+six
+pymysql
+sqlalchemy
+ipykernel
+cryptography
+
